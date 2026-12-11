@@ -1,0 +1,9 @@
+d = {"label": "srv", "value": 27, "limit": 25}
+
+
+class Record:
+    def fun(self, d):
+        for i in d.keys():
+            print(d[i])
+
+fun(d)
