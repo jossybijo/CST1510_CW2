@@ -8,3 +8,9 @@ DATA/app.db
 DATA/users.txt
 .streamlit/secrets.toml
 practice/
+
+.streamlit/secrets.toml
+.env
+*.db
+__pycache__/
+.pytest_cache/
