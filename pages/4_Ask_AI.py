@@ -2,6 +2,7 @@
 import os
 
 import streamlit as st
+import time
 
 from app_model.ai import AI_PROVIDER, ask_ai
 from app_model.db import connect_database
@@ -51,6 +52,8 @@ for message in st.session_state["chat"]:
         st.write(message["content"])
 
 question = st.chat_input("Ask a question about the data")
+
+
 if question:
     with st.chat_message("user"):
         st.write(question)
@@ -63,6 +66,8 @@ if question:
         {"role": "assistant", "content": answer},
     ]
 
+
+st.button("Rerun")
 if st.session_state["chat"] and st.button("Clear chat"):
     st.session_state["chat"] = []
     st.rerun()

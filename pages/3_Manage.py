@@ -1,5 +1,6 @@
 import pandas as pd
 import streamlit as st
+import time
 
 from app_model.db import connect_database
 from app_model.records import add_record, delete_record, get_all_records, get_columns, update_record
@@ -33,6 +34,19 @@ with add_tab:
         if st.form_submit_button("Add row"):
             add_record(conn, values)
             st.success("Row added.")
+
+##
+progress_text = "Operation in progress. Please wait."
+my_bar = st.progress(0, text=progress_text)
+
+for percent_complete in range(100):
+    time.sleep(0.01)
+    my_bar.progress(percent_complete + 1, text=progress_text)
+time.sleep(1)
+my_bar.empty()
+
+st.button("Rerun")
+##
 
 with edit_tab:
     row_id = st.number_input("row_id (shown on the Data page)", min_value=1, step=1, key="edit_id")
