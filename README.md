@@ -1,4 +1,6 @@
-# Week 12: AI assistant and finish
+# CST1510 Data App - Covid19 App
+
+## Overview
 
 **This week your project gains:** an Ask AI page (Groq or ChatGPT) that answers questions about your data, a README, and (optional) automatic tests.
 
