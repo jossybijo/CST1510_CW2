@@ -32,33 +32,26 @@ CST1510_CW2/
 ```
 
 ---
-
-## Workshop
-
-| Do |
-|---|
-| **Demo:** ask the Ask AI page a question about the earthquake data; then run `python -m pytest` |
-| Topic: `01 - API Keys, Reviewed/` (keeping a key out of code) |
-| Topic: `02 - Calling the ChatGPT API/` (messages, roles, history, Groq, a Streamlit chat page) |
-| Topic: `03 - Testing Your App/` (optional: pytest, `tmp_path`, fakes instead of the network) |
-| Topic: `04 - Deploying/` (optional: putting it online) |
-
 ## Lab
 
 Everything is in `LAB/W12_Lab.ipynb`.
 
 | Part | |
 |---|---|
-| Steps 1 to 3 | key, first call, conversation history |
-| Step 4 | `app_model/ai.py` |
-| Step 5 | the chat page |
-| Step 6 | tests (optional) |
-| Step 7 | README, final walk-through, commit |
+| Steps 1 | get data from an API and save it as a CSV file  |
+| Step 2 | register and log in (passwords hashed with bcrypt) |
+| Step 3 | a SQLite database, and the code split into a package  |
+| Step 4 | a Streamlit dashboard with a login page  |
+| Step 5 | an AI assistant, testing, deploying, adding a README, final walk-through, commit |
 
-## Folder
+## Conclusion
+This project uses a demonstration of how an interactive web application can be created using python and streamlit. 
+It involves data insertion, deletion, modification and loading; data visualization, and AI chatbox all in one application.
 
-| | |
-|---|---|
-| `DEMO/project/` | the instructor's finished example (earthquakes) |
-| `LAB/` | the step-by-step notebook |
-| `0x - topic folders` | walkthrough + examples |
+## Author
+Module: CST1510
+Project: Data Management Application
+Author: Jossy Bijo
+Course: Bsc. AI and Data Science
+
+
