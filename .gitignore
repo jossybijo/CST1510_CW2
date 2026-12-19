@@ -9,7 +9,8 @@ DATA/users.txt
 .streamlit/secrets.toml
 practice/
 
-.streamlit/secrets.toml
+.streamlit/secrets.toml.example
+.streamlit/secrets.toml.example
 .env
 *.db
 __pycache__/
